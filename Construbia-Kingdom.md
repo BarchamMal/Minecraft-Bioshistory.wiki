@@ -1,3 +1,6 @@
+This is the taxonomy of the Construbia Kingdom
+Bear in mind that none of the names necessarily mean anything; they're almost totally made up, though a few have Latin or Greek roots.
+
 Construbia Kingdom: All non-biological or non-animal animate creatures
   - Strudinus Group: All mechanical creatures
     - Aregefeia Baranci: All aggressive constructs
