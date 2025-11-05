@@ -1,4 +1,4 @@
-This is the taxonomy of the Minecelic Domain.
+This is the taxonomy of the Liceritua Kingdom
 Bear in mind that none of the names necessarily mean anything; they're almost totally made up, though a few have Latin or Greek roots.
 
 Liceritua Kingdom: All biological creatures
