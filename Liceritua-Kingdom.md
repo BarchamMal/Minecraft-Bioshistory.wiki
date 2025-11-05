@@ -1,8 +1,7 @@
 This is the taxonomy of the Minecelic Domain.
 Bear in mind that none of the names necessarily mean anything; they're almost totally made up, though a few have Latin or Greek roots.
 
-Minecelic Domain: All organisms in Minecraft
-- Liceritua Kingdom: All biological creatures
+Liceritua Kingdom: All biological creatures
   - Spiniusina Phylum: All creatures with bone systems
     - Baredare Class: All creatures which do not lay eggs, breathe air, and have two to four limbs
       - Asymtria Order: Baredare evolved to stand upright with two of their limbs above the others, large heads/brains, and no tails
